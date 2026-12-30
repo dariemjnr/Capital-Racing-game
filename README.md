@@ -28,6 +28,13 @@ Arcade street racing game built in **Unity 6 (`6000.3.26f1`, URP)** featuring re
 - **Y**: Driver text chat | **V / T**: Push-to-talk radio | **R**: Restart | **Esc**: Pause
 
 ## Opening & Building
-1. Open the project folder in **Unity 6 (`6000.3.26f1`)** with URP and Android Build Support installed.
-2. Open `Assets/Scenes/SampleScene.unity` and press **Play**.
-3. To build binaries: use the top menu **Capital Racing Game → Configure Android Settings / Build Android APK / Build Windows EXE**.
+1. Open the project folder in **Unity 6 (`6000.3.26f1`)**. Install **Android Build Support** for this editor version if you plan to build the APK.
+2. For regular Play Mode testing, open `Assets/Scenes/SampleScene.unity` and press **Play**. To preview the Android build's startup scene in the editor, open `Assets/Scenes/AbujaCorridor.unity` and press **Play**.
+3. Use the **Capital Racing Game** menu to build. The build commands select their scenes automatically and write to `Build/` under the project root.
+
+   | Menu command | Scenes in build order | Output |
+   | --- | --- | --- |
+   | **Build Windows EXE** | `SampleScene.unity` | `Build/CapitalRacingGame.exe` |
+   | **Build Android APK** | `AbujaCorridor.unity`, then `SampleScene.unity` | `Build/CapitalRacingGame.apk` |
+
+   **Build Android APK** applies the Android player settings automatically. Use **Configure Android Settings** to apply those settings without building.
